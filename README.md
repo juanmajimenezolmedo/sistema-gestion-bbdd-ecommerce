@@ -103,4 +103,22 @@
 
 ## 📁 Estructura del Proyecto
 
-
+sistema-gestion-bbdd-ecommerce/
+│
+├── 1_BBDD_Tablas.sql
+│   # Script para la creación de tablas en la base de datos.
+│
+├── 2_ProcedimientosAlmacenados.sql
+│   # Script con procedimientos almacenados (lógica de negocio).
+│
+├── 3_Triggers.sql
+│   # Script para la creación de triggers (automatización de eventos).
+│
+├── 4_Vistas.sql
+│   # Script para la creación de vistas (consultas predefinidas).
+│
+├── 5_VerificacionCreacionCorrecta.sql
+│   # Script para verificar que la base de datos se creó correctamente.
+│
+└── README.md
+    # Documentación del proyecto: descripción, instrucciones y detalles.
